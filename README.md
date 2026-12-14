@@ -80,6 +80,7 @@ by Start View, which shows the tile with **Start**.
 
 ## Licence
 
-Copyright © 2026 Arkadiusz Raj (hijax_pl). MIT (`LICENSE`). The page bundles Mermaid, CodeMirror
-and React (MIT) and the libraries Mermaid is built on, each under its own licence
-(`packaging/copyright`). `src/view-shell/` is the View-Shell submodule (the family's shared code).
+Copyright © 2024–2026 Arkadiusz Raj. Freeware: free to use, also commercially, and to pass on
+unmodified; no warranty. The full text: [LICENSE](LICENSE); the components of other authors in
+a package and their licences (Mermaid, CodeMirror, React and the libraries Mermaid is built on):
+its THIRD-PARTY-NOTICES. `src/view-shell/` is the View-Shell submodule (the family's shared code).
