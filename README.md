@@ -12,7 +12,7 @@ Markdown documents carry in their `mermaid` blocks: **sequence diagrams**, **flo
 again after every change; the picture is saved as **SVG** or **PNG**. A script in, a picture out:
 in the window, or on the command line with `flow-view render`.
 
-!The window of Flow View
+![The window of Flow View](img/window.png)
 
 It is a program of the Start View family
 ([View-Launcher](https://github.com/ArkadiuszRaj/View-Launcher)): the same kind of program as the
@@ -74,8 +74,14 @@ fetched from the network. An error of the script is printed with its line and th
 
 ## Installing
 
-Built from this checkout for now (`make`, then `node bin/flow-view.js`, or `make packages` for
-the `.deb`, the AppImage, the Windows installer and zip, the macOS tar.gz, each with a bundled
+The packages are on the [latest release](https://github.com/ArkadiuszRaj/Flow-View-release/releases/latest)
+(the `.deb`, the AppImage, the Windows installer and zip, the macOS tar.gz, each with a bundled
+Node.js; the SHA-256 of every file is in its notes); the manual says how each is installed. From
+this checkout: `make`, then `node bin/flow-view.js`, or `make packages`; see
+
+The manual as PDF:
+[Flow-View-manual.pdf](https://github.com/ArkadiuszRaj/Flow-View-release/releases/latest/download/Flow-View-manual.pdf),
+[Flow-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/Flow-View-release/releases/latest/download/Flow-View-podrecznik.pdf). A checkout built next to View-Launcher's is found
 by Start View, which shows the tile with **Start**.
 
 ## Licence
